@@ -1,15 +1,15 @@
 {
-  "sync_time": "2026-11-29T10:46:06.332384+08:00",
-  "sync_time_str": "2026-11-29 10:46:06",
+  "sync_time": "2026-11-29T19:03:43.087891+08:00",
+  "sync_time_str": "2026-11-29 19:03:43",
   "route_id": "6670",
   "route_name": "台灣好行日月潭線",
   "status": "operating",
   "is_operating": true,
-  "message": "即時營運中：全線共有 22 輛車在線",
-  "bus_count": 22,
+  "message": "即時營運中：全線共有 16 輛車在線",
+  "bus_count": 16,
   "buses": [
     {
-      "PlateNumb": "KKA-6732",
+      "PlateNumb": "910-U7",
       "OperatorID": "64",
       "OperatorNo": "0902",
       "RouteUID": "THB6670",
@@ -18,155 +18,27 @@
         "Zh_tw": "6670",
         "En": "6670"
       },
-      "SubRouteUID": "THB6670B2",
-      "SubRouteID": "6670B2",
+      "SubRouteUID": "THB6670H2",
+      "SubRouteID": "6670H2",
       "SubRouteName": {
-        "Zh_tw": "6670B",
-        "En": "6670B"
+        "Zh_tw": "6670H",
+        "En": "6670H"
       },
       "Direction": 1,
       "BusPosition": {
-        "PositionLon": 120.926593333333,
-        "PositionLat": 23.9788816666667,
-        "GeoHash": "wsmbrv0p1"
+        "PositionLon": 120.69717,
+        "PositionLat": 24.01258,
+        "GeoHash": "wsmbde2gr"
       },
-      "Speed": 82,
-      "Azimuth": 348,
+      "Speed": 14,
+      "Azimuth": 287,
       "DutyStatus": 1,
       "BusStatus": 0,
       "MessageType": 1,
-      "GPSTime": "2026-11-29T10:45:59+08:00",
-      "SrcRecTime": "2026-11-29T10:45:59+08:00",
-      "SrcTransTime": "2026-11-29T10:45:59+08:00",
-      "UpdateTime": "2026-11-29T10:46:03+08:00"
-    },
-    {
-      "PlateNumb": "KKA-6768",
-      "OperatorID": "64",
-      "OperatorNo": "0902",
-      "RouteUID": "THB6670",
-      "RouteID": "6670",
-      "RouteName": {
-        "Zh_tw": "6670",
-        "En": "6670"
-      },
-      "SubRouteUID": "THB6670A1",
-      "SubRouteID": "6670A1",
-      "SubRouteName": {
-        "Zh_tw": "6670A",
-        "En": "6670A"
-      },
-      "Direction": 0,
-      "BusPosition": {
-        "PositionLon": 120.929446666667,
-        "PositionLat": 23.89472,
-        "GeoHash": "wsjzzvfhu"
-      },
-      "Speed": 60,
-      "Azimuth": 252,
-      "DutyStatus": 1,
-      "BusStatus": 0,
-      "MessageType": 1,
-      "GPSTime": "2026-11-29T10:46:02+08:00",
-      "SrcRecTime": "2026-11-29T10:46:02+08:00",
-      "SrcTransTime": "2026-11-29T10:46:02+08:00",
-      "UpdateTime": "2026-11-29T10:46:03+08:00"
-    },
-    {
-      "PlateNumb": "981-FX",
-      "OperatorID": "64",
-      "OperatorNo": "0902",
-      "RouteUID": "THB6670",
-      "RouteID": "6670",
-      "RouteName": {
-        "Zh_tw": "6670",
-        "En": "6670"
-      },
-      "SubRouteUID": "THB667001",
-      "SubRouteID": "667001",
-      "SubRouteName": {
-        "Zh_tw": "6670",
-        "En": "6670"
-      },
-      "Direction": 0,
-      "BusPosition": {
-        "PositionLon": 120.91799,
-        "PositionLat": 23.9783283333333,
-        "GeoHash": "wsmbrt1gc"
-      },
-      "Speed": 63,
-      "Azimuth": 118,
-      "DutyStatus": 1,
-      "BusStatus": 0,
-      "MessageType": 1,
-      "GPSTime": "2026-11-29T10:45:54+08:00",
-      "SrcRecTime": "2026-11-29T10:45:54+08:00",
-      "SrcTransTime": "2026-11-29T10:45:54+08:00",
-      "UpdateTime": "2026-11-29T10:45:58+08:00"
-    },
-    {
-      "PlateNumb": "KKZ-8686",
-      "OperatorID": "64",
-      "OperatorNo": "0902",
-      "RouteUID": "THB6670",
-      "RouteID": "6670",
-      "RouteName": {
-        "Zh_tw": "6670",
-        "En": "6670"
-      },
-      "SubRouteUID": "THB6670E1",
-      "SubRouteID": "6670E1",
-      "SubRouteName": {
-        "Zh_tw": "6670E",
-        "En": "6670E"
-      },
-      "Direction": 0,
-      "BusPosition": {
-        "PositionLon": 120.930825,
-        "PositionLat": 23.8951566666667,
-        "GeoHash": "wsjzzvgpk"
-      },
-      "Speed": 57,
-      "Azimuth": 251,
-      "DutyStatus": 1,
-      "BusStatus": 0,
-      "MessageType": 1,
-      "GPSTime": "2026-11-29T10:45:54+08:00",
-      "SrcRecTime": "2026-11-29T10:45:53+08:00",
-      "SrcTransTime": "2026-11-29T10:45:53+08:00",
-      "UpdateTime": "2026-11-29T10:45:58+08:00"
-    },
-    {
-      "PlateNumb": "953-FX",
-      "OperatorID": "64",
-      "OperatorNo": "0902",
-      "RouteUID": "THB6670",
-      "RouteID": "6670",
-      "RouteName": {
-        "Zh_tw": "6670",
-        "En": "6670"
-      },
-      "SubRouteUID": "THB6670B2",
-      "SubRouteID": "6670B2",
-      "SubRouteName": {
-        "Zh_tw": "6670B",
-        "En": "6670B"
-      },
-      "Direction": 1,
-      "BusPosition": {
-        "PositionLon": 120.922425,
-        "PositionLat": 23.8898616666667,
-        "GeoHash": "wsjzztj08"
-      },
-      "Speed": 51,
-      "Azimuth": 16,
-      "DutyStatus": 1,
-      "BusStatus": 0,
-      "MessageType": 1,
-      "GPSTime": "2026-11-29T10:45:51+08:00",
-      "SrcRecTime": "2026-11-29T10:45:51+08:00",
-      "SrcTransTime": "2026-11-29T10:45:51+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "GPSTime": "2026-11-29T19:03:41+08:00",
+      "SrcRecTime": "2026-11-29T19:03:41+08:00",
+      "SrcTransTime": "2026-11-29T19:03:41+08:00",
+      "UpdateTime": "2026-11-29T19:03:43+08:00"
     },
     {
       "PlateNumb": "986-FX",
@@ -186,86 +58,22 @@
       },
       "Direction": 0,
       "BusPosition": {
-        "PositionLon": 120.685613333333,
-        "PositionLat": 24.1385033333333,
-        "GeoHash": "wsmc6628f"
+        "PositionLon": 120.81975,
+        "PositionLat": 24.0046866666667,
+        "GeoHash": "wsmbt3fm2"
       },
-      "Speed": 18,
-      "Azimuth": 220,
+      "Speed": 0,
+      "Azimuth": 0,
       "DutyStatus": 1,
       "BusStatus": 0,
       "MessageType": 1,
-      "GPSTime": "2026-11-29T10:45:53+08:00",
-      "SrcRecTime": "2026-11-29T10:45:52+08:00",
-      "SrcTransTime": "2026-11-29T10:45:52+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "GPSTime": "2026-11-29T19:03:42+08:00",
+      "SrcRecTime": "2026-11-29T19:03:42+08:00",
+      "SrcTransTime": "2026-11-29T19:03:42+08:00",
+      "UpdateTime": "2026-11-29T19:03:43+08:00"
     },
     {
-      "PlateNumb": "KKA-6713",
-      "OperatorID": "64",
-      "OperatorNo": "0902",
-      "RouteUID": "THB6670",
-      "RouteID": "6670",
-      "RouteName": {
-        "Zh_tw": "6670",
-        "En": "6670"
-      },
-      "SubRouteUID": "THB6670D1",
-      "SubRouteID": "6670D1",
-      "SubRouteName": {
-        "Zh_tw": "6670D",
-        "En": "6670D"
-      },
-      "Direction": 0,
-      "BusPosition": {
-        "PositionLon": 120.922615,
-        "PositionLat": 23.92151,
-        "GeoHash": "wsmbpdv0v"
-      },
-      "Speed": 60,
-      "Azimuth": 171,
-      "DutyStatus": 1,
-      "BusStatus": 0,
-      "MessageType": 1,
-      "GPSTime": "2026-11-29T10:45:51+08:00",
-      "SrcRecTime": "2026-11-29T10:45:51+08:00",
-      "SrcTransTime": "2026-11-29T10:45:51+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
-    },
-    {
-      "PlateNumb": "KKA-6736",
-      "OperatorID": "64",
-      "OperatorNo": "0902",
-      "RouteUID": "THB6670",
-      "RouteID": "6670",
-      "RouteName": {
-        "Zh_tw": "6670",
-        "En": "6670"
-      },
-      "SubRouteUID": "THB6670H1",
-      "SubRouteID": "6670H1",
-      "SubRouteName": {
-        "Zh_tw": "6670H",
-        "En": "6670H"
-      },
-      "Direction": 0,
-      "BusPosition": {
-        "PositionLon": 120.605446666667,
-        "PositionLat": 24.09014,
-        "GeoHash": "wsmc03qpn"
-      },
-      "Speed": 78,
-      "Azimuth": 116,
-      "DutyStatus": 1,
-      "BusStatus": 0,
-      "MessageType": 1,
-      "GPSTime": "2026-11-29T10:45:51+08:00",
-      "SrcRecTime": "2026-11-29T10:45:50+08:00",
-      "SrcTransTime": "2026-11-29T10:45:50+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
-    },
-    {
-      "PlateNumb": "KKA-6759",
+      "PlateNumb": "KKA-6725",
       "OperatorID": "64",
       "OperatorNo": "0902",
       "RouteUID": "THB6670",
@@ -282,22 +90,22 @@
       },
       "Direction": 1,
       "BusPosition": {
-        "PositionLon": 120.948866666667,
-        "PositionLat": 23.97102,
-        "GeoHash": "wsq027b32"
+        "PositionLon": 120.964578333333,
+        "PositionLat": 23.9674283333333,
+        "GeoHash": "wsq02e5sq"
       },
-      "Speed": 0,
-      "Azimuth": 106,
+      "Speed": 2,
+      "Azimuth": 247,
       "DutyStatus": 1,
       "BusStatus": 0,
       "MessageType": 1,
-      "GPSTime": "2026-11-29T10:45:51+08:00",
-      "SrcRecTime": "2026-11-29T10:45:51+08:00",
-      "SrcTransTime": "2026-11-29T10:45:51+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "GPSTime": "2026-11-29T19:03:33+08:00",
+      "SrcRecTime": "2026-11-29T19:03:33+08:00",
+      "SrcTransTime": "2026-11-29T19:03:33+08:00",
+      "UpdateTime": "2026-11-29T19:03:38+08:00"
     },
     {
-      "PlateNumb": "KKA-6761",
+      "PlateNumb": "KKA-6759",
       "OperatorID": "64",
       "OperatorNo": "0902",
       "RouteUID": "THB6670",
@@ -306,59 +114,59 @@
         "Zh_tw": "6670",
         "En": "6670"
       },
-      "SubRouteUID": "THB6670B2",
-      "SubRouteID": "6670B2",
+      "SubRouteUID": "THB6670D1",
+      "SubRouteID": "6670D1",
       "SubRouteName": {
-        "Zh_tw": "6670B",
-        "En": "6670B"
-      },
-      "Direction": 1,
-      "BusPosition": {
-        "PositionLon": 120.776645,
-        "PositionLat": 23.9840866666667,
-        "GeoHash": "wsmbkq4v7"
-      },
-      "Speed": 98,
-      "Azimuth": 236,
-      "DutyStatus": 1,
-      "BusStatus": 0,
-      "MessageType": 1,
-      "GPSTime": "2026-11-29T10:45:52+08:00",
-      "SrcRecTime": "2026-11-29T10:45:52+08:00",
-      "SrcTransTime": "2026-11-29T10:45:52+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
-    },
-    {
-      "PlateNumb": "KKA-6765",
-      "OperatorID": "64",
-      "OperatorNo": "0902",
-      "RouteUID": "THB6670",
-      "RouteID": "6670",
-      "RouteName": {
-        "Zh_tw": "6670",
-        "En": "6670"
-      },
-      "SubRouteUID": "THB6670B1",
-      "SubRouteID": "6670B1",
-      "SubRouteName": {
-        "Zh_tw": "6670B",
-        "En": "6670B"
+        "Zh_tw": "6670D",
+        "En": "6670D"
       },
       "Direction": 0,
       "BusPosition": {
-        "PositionLon": 120.619665,
-        "PositionLat": 24.1189733333333,
-        "GeoHash": "wsmc0y8x1"
+        "PositionLon": 120.68629,
+        "PositionLat": 24.1397883333333,
+        "GeoHash": "wsmc66906"
       },
-      "Speed": 44,
-      "Azimuth": 170,
+      "Speed": 0,
+      "Azimuth": 53,
       "DutyStatus": 1,
       "BusStatus": 0,
       "MessageType": 1,
-      "GPSTime": "2026-11-29T10:45:52+08:00",
-      "SrcRecTime": "2026-11-29T10:45:52+08:00",
-      "SrcTransTime": "2026-11-29T10:45:52+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "GPSTime": "2026-11-29T19:03:35+08:00",
+      "SrcRecTime": "2026-11-29T19:03:34+08:00",
+      "SrcTransTime": "2026-11-29T19:03:34+08:00",
+      "UpdateTime": "2026-11-29T19:03:38+08:00"
+    },
+    {
+      "PlateNumb": "953-FX",
+      "OperatorID": "64",
+      "OperatorNo": "0902",
+      "RouteUID": "THB6670",
+      "RouteID": "6670",
+      "RouteName": {
+        "Zh_tw": "6670",
+        "En": "6670"
+      },
+      "SubRouteUID": "THB6670F2",
+      "SubRouteID": "6670F2",
+      "SubRouteName": {
+        "Zh_tw": "6670F",
+        "En": "6670F"
+      },
+      "Direction": 1,
+      "BusPosition": {
+        "PositionLon": 120.66239,
+        "PositionLat": 24.127275,
+        "GeoHash": "wsmc38pxt"
+      },
+      "Speed": 0,
+      "Azimuth": 64,
+      "DutyStatus": 1,
+      "BusStatus": 0,
+      "MessageType": 1,
+      "GPSTime": "2026-11-29T19:03:31+08:00",
+      "SrcRecTime": "2026-11-29T19:03:31+08:00",
+      "SrcTransTime": "2026-11-29T19:03:31+08:00",
+      "UpdateTime": "2026-11-29T19:03:33+08:00"
     },
     {
       "PlateNumb": "950-FX",
@@ -370,30 +178,30 @@
         "Zh_tw": "6670",
         "En": "6670"
       },
-      "SubRouteUID": "THB6670B2",
-      "SubRouteID": "6670B2",
+      "SubRouteUID": "THB667002",
+      "SubRouteID": "667002",
       "SubRouteName": {
-        "Zh_tw": "6670B",
-        "En": "6670B"
+        "Zh_tw": "6670",
+        "En": "6670"
       },
       "Direction": 1,
       "BusPosition": {
-        "PositionLon": 120.616345,
-        "PositionLat": 24.1116883333333,
-        "GeoHash": "wsmc0tqhu"
+        "PositionLon": 120.623521666667,
+        "PositionLat": 24.0828583333333,
+        "GeoHash": "wsmc0b5kg"
       },
-      "Speed": 0,
-      "Azimuth": 0,
+      "Speed": 37,
+      "Azimuth": 279,
       "DutyStatus": 1,
       "BusStatus": 0,
       "MessageType": 1,
-      "GPSTime": "2026-11-29T10:45:45+08:00",
-      "SrcRecTime": "2026-11-29T10:45:45+08:00",
-      "SrcTransTime": "2026-11-29T10:45:45+08:00",
-      "UpdateTime": "2026-11-29T10:45:48+08:00"
+      "GPSTime": "2026-11-29T19:03:25+08:00",
+      "SrcRecTime": "2026-11-29T19:03:25+08:00",
+      "SrcTransTime": "2026-11-29T19:03:25+08:00",
+      "UpdateTime": "2026-11-29T19:03:28+08:00"
     },
     {
-      "PlateNumb": "KKA-6703",
+      "PlateNumb": "KKA-6758",
       "OperatorID": "64",
       "OperatorNo": "0902",
       "RouteUID": "THB6670",
@@ -402,30 +210,30 @@
         "Zh_tw": "6670",
         "En": "6670"
       },
-      "SubRouteUID": "THB6670A1",
-      "SubRouteID": "6670A1",
+      "SubRouteUID": "THB6670B2",
+      "SubRouteID": "6670B2",
       "SubRouteName": {
-        "Zh_tw": "6670A",
-        "En": "6670A"
+        "Zh_tw": "6670B",
+        "En": "6670B"
       },
-      "Direction": 0,
+      "Direction": 1,
       "BusPosition": {
-        "PositionLon": 120.87565,
-        "PositionLat": 23.97655,
-        "GeoHash": "wsmbqsfcw"
+        "PositionLon": 120.617771666667,
+        "PositionLat": 24.1198466666667,
+        "GeoHash": "wsmc0wzhm"
       },
-      "Speed": 0,
-      "Azimuth": 0,
+      "Speed": 3,
+      "Azimuth": 254,
       "DutyStatus": 1,
       "BusStatus": 0,
       "MessageType": 1,
-      "GPSTime": "2026-11-29T10:45:47+08:00",
-      "SrcRecTime": "2026-11-29T10:45:46+08:00",
-      "SrcTransTime": "2026-11-29T10:45:46+08:00",
-      "UpdateTime": "2026-11-29T10:45:48+08:00"
+      "GPSTime": "2026-11-29T19:03:26+08:00",
+      "SrcRecTime": "2026-11-29T19:03:26+08:00",
+      "SrcTransTime": "2026-11-29T19:03:26+08:00",
+      "UpdateTime": "2026-11-29T19:03:28+08:00"
     },
     {
-      "PlateNumb": "KKA-6712",
+      "PlateNumb": "KKA-6767",
       "OperatorID": "64",
       "OperatorNo": "0902",
       "RouteUID": "THB6670",
@@ -442,83 +250,19 @@
       },
       "Direction": 1,
       "BusPosition": {
-        "PositionLon": 120.616518333333,
-        "PositionLat": 24.111805,
-        "GeoHash": "wsmc0tqm2"
+        "PositionLon": 120.60975,
+        "PositionLat": 24.0876033333333,
+        "GeoHash": "wsmc09126"
       },
-      "Speed": 0,
-      "Azimuth": 0,
+      "Speed": 45,
+      "Azimuth": 313,
       "DutyStatus": 1,
       "BusStatus": 0,
       "MessageType": 1,
-      "GPSTime": "2026-11-29T10:45:48+08:00",
-      "SrcRecTime": "2026-11-29T10:45:47+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:48+08:00"
-    },
-    {
-      "PlateNumb": "KKA-6753",
-      "OperatorID": "64",
-      "OperatorNo": "0902",
-      "RouteUID": "THB6670",
-      "RouteID": "6670",
-      "RouteName": {
-        "Zh_tw": "6670",
-        "En": "6670"
-      },
-      "SubRouteUID": "THB6670F1",
-      "SubRouteID": "6670F1",
-      "SubRouteName": {
-        "Zh_tw": "6670F",
-        "En": "6670F"
-      },
-      "Direction": 0,
-      "BusPosition": {
-        "PositionLon": 120.925863333333,
-        "PositionLat": 23.9101916666667,
-        "GeoHash": "wsmbp8xwb"
-      },
-      "Speed": 30,
-      "Azimuth": 192,
-      "DutyStatus": 1,
-      "BusStatus": 0,
-      "MessageType": 1,
-      "GPSTime": "2026-11-29T10:45:46+08:00",
-      "SrcRecTime": "2026-11-29T10:45:46+08:00",
-      "SrcTransTime": "2026-11-29T10:45:46+08:00",
-      "UpdateTime": "2026-11-29T10:45:48+08:00"
-    },
-    {
-      "PlateNumb": "957-FX",
-      "OperatorID": "64",
-      "OperatorNo": "0902",
-      "RouteUID": "THB6670",
-      "RouteID": "6670",
-      "RouteName": {
-        "Zh_tw": "6670",
-        "En": "6670"
-      },
-      "SubRouteUID": "THB6670H2",
-      "SubRouteID": "6670H2",
-      "SubRouteName": {
-        "Zh_tw": "6670H",
-        "En": "6670H"
-      },
-      "Direction": 1,
-      "BusPosition": {
-        "PositionLon": 120.686135,
-        "PositionLat": 24.1396283333333,
-        "GeoHash": "wsmc662zw"
-      },
-      "Speed": 0,
-      "Azimuth": 4,
-      "DutyStatus": 2,
-      "BusStatus": 0,
-      "MessageType": 1,
-      "GPSTime": "2026-11-29T10:44:47+08:00",
-      "SrcRecTime": "2026-11-29T10:44:47+08:00",
-      "SrcTransTime": "2026-11-29T10:44:47+08:00",
-      "UpdateTime": "2026-11-29T10:44:48+08:00"
+      "GPSTime": "2026-11-29T19:03:28+08:00",
+      "SrcRecTime": "2026-11-29T19:03:27+08:00",
+      "SrcTransTime": "2026-11-29T19:03:27+08:00",
+      "UpdateTime": "2026-11-29T19:03:28+08:00"
     },
     {
       "PlateNumb": "KKA-6775",
@@ -538,19 +282,19 @@
       },
       "Direction": 1,
       "BusPosition": {
-        "PositionLon": 120.91055,
-        "PositionLat": 23.866865,
-        "GeoHash": "wsjzz2u6s"
+        "PositionLon": 120.63507,
+        "PositionLat": 24.0746816666667,
+        "GeoHash": "wsmbcnev0"
       },
-      "Speed": 0,
-      "Azimuth": 131,
+      "Speed": 89,
+      "Azimuth": 326,
       "DutyStatus": 1,
       "BusStatus": 0,
       "MessageType": 1,
-      "GPSTime": "2026-11-29T10:37:41+08:00",
-      "SrcRecTime": "2026-11-29T10:37:41+08:00",
-      "SrcTransTime": "2026-11-29T10:37:41+08:00",
-      "UpdateTime": "2026-11-29T10:37:43+08:00"
+      "GPSTime": "2026-11-29T19:03:23+08:00",
+      "SrcRecTime": "2026-11-29T19:03:23+08:00",
+      "SrcTransTime": "2026-11-29T19:03:23+08:00",
+      "UpdateTime": "2026-11-29T19:03:28+08:00"
     },
     {
       "PlateNumb": "958-FX",
@@ -562,30 +306,30 @@
         "Zh_tw": "6670",
         "En": "6670"
       },
-      "SubRouteUID": "THB6670B1",
-      "SubRouteID": "6670B1",
+      "SubRouteUID": "THB6670H1",
+      "SubRouteID": "6670H1",
       "SubRouteName": {
-        "Zh_tw": "6670B",
-        "En": "6670B"
+        "Zh_tw": "6670H",
+        "En": "6670H"
       },
       "Direction": 0,
       "BusPosition": {
-        "PositionLon": 120.916501666667,
-        "PositionLat": 23.8704033333333,
-        "GeoHash": "wsjzz92xn"
+        "PositionLon": 120.967548333333,
+        "PositionLat": 23.96511,
+        "GeoHash": "wsq02dtyu"
       },
-      "Speed": 45,
-      "Azimuth": 9,
+      "Speed": 14,
+      "Azimuth": 317,
       "DutyStatus": 2,
       "BusStatus": 0,
       "MessageType": 1,
-      "GPSTime": "2026-11-29T10:16:44+08:00",
-      "SrcRecTime": "2026-11-29T10:16:43+08:00",
-      "SrcTransTime": "2026-11-29T10:16:44+08:00",
-      "UpdateTime": "2026-11-29T10:16:48+08:00"
+      "GPSTime": "2026-11-29T18:56:45+08:00",
+      "SrcRecTime": "2026-11-29T18:56:45+08:00",
+      "SrcTransTime": "2026-11-29T18:56:45+08:00",
+      "UpdateTime": "2026-11-29T18:56:48+08:00"
     },
     {
-      "PlateNumb": "KKA-6758",
+      "PlateNumb": "KKA-6765",
       "OperatorID": "64",
       "OperatorNo": "0902",
       "RouteUID": "THB6670",
@@ -602,22 +346,22 @@
       },
       "Direction": 0,
       "BusPosition": {
-        "PositionLon": 120.911161666667,
-        "PositionLat": 23.8667033333333,
-        "GeoHash": "wsjzz2ucd"
+        "PositionLon": 120.911413333333,
+        "PositionLat": 23.8666683333333,
+        "GeoHash": "wsjzz2v12"
       },
-      "Speed": 13,
-      "Azimuth": 293,
+      "Speed": 0,
+      "Azimuth": 321,
       "DutyStatus": 2,
       "BusStatus": 0,
       "MessageType": 1,
-      "GPSTime": "2026-11-29T10:07:03+08:00",
-      "SrcRecTime": "2026-11-29T10:07:03+08:00",
-      "SrcTransTime": "2026-11-29T10:07:03+08:00",
-      "UpdateTime": "2026-11-29T10:07:08+08:00"
+      "GPSTime": "2026-11-29T18:54:18+08:00",
+      "SrcRecTime": "2026-11-29T18:54:18+08:00",
+      "SrcTransTime": "2026-11-29T18:54:18+08:00",
+      "UpdateTime": "2026-11-29T18:54:23+08:00"
     },
     {
-      "PlateNumb": "978-FX",
+      "PlateNumb": "KKA-6732",
       "OperatorID": "64",
       "OperatorNo": "0902",
       "RouteUID": "THB6670",
@@ -634,22 +378,22 @@
       },
       "Direction": 1,
       "BusPosition": {
-        "PositionLon": 120.9018,
-        "PositionLat": 23.8553433333333,
-        "GeoHash": "wsjzxnwp2"
+        "PositionLon": 120.686035,
+        "PositionLat": 24.1400566666667,
+        "GeoHash": "wsmc668fh"
       },
-      "Speed": 0,
-      "Azimuth": 249,
+      "Speed": 6,
+      "Azimuth": 30,
       "DutyStatus": 2,
       "BusStatus": 0,
       "MessageType": 1,
-      "GPSTime": "2026-11-29T10:06:38+08:00",
-      "SrcRecTime": "2026-11-29T10:06:38+08:00",
-      "SrcTransTime": "2026-11-29T10:06:38+08:00",
-      "UpdateTime": "2026-11-29T10:06:43+08:00"
+      "GPSTime": "2026-11-29T18:53:15+08:00",
+      "SrcRecTime": "2026-11-29T18:53:15+08:00",
+      "SrcTransTime": "2026-11-29T18:53:15+08:00",
+      "UpdateTime": "2026-11-29T18:53:18+08:00"
     },
     {
-      "PlateNumb": "KKA-6725",
+      "PlateNumb": "978-FX",
       "OperatorID": "64",
       "OperatorNo": "0902",
       "RouteUID": "THB6670",
@@ -658,30 +402,62 @@
         "Zh_tw": "6670",
         "En": "6670"
       },
-      "SubRouteUID": "THB6670F1",
-      "SubRouteID": "6670F1",
+      "SubRouteUID": "THB6670H1",
+      "SubRouteID": "6670H1",
+      "SubRouteName": {
+        "Zh_tw": "6670H",
+        "En": "6670H"
+      },
+      "Direction": 0,
+      "BusPosition": {
+        "PositionLon": 120.969253333333,
+        "PositionLat": 23.9638483333333,
+        "GeoHash": "wsq02drpe"
+      },
+      "Speed": 0,
+      "Azimuth": 137,
+      "DutyStatus": 2,
+      "BusStatus": 0,
+      "MessageType": 1,
+      "GPSTime": "2026-11-29T18:42:18+08:00",
+      "SrcRecTime": "2026-11-29T18:42:17+08:00",
+      "SrcTransTime": "2026-11-29T18:42:17+08:00",
+      "UpdateTime": "2026-11-29T18:42:18+08:00"
+    },
+    {
+      "PlateNumb": "KKA-6751",
+      "OperatorID": "64",
+      "OperatorNo": "0902",
+      "RouteUID": "THB6670",
+      "RouteID": "6670",
+      "RouteName": {
+        "Zh_tw": "6670",
+        "En": "6670"
+      },
+      "SubRouteUID": "THB6670F2",
+      "SubRouteID": "6670F2",
       "SubRouteName": {
         "Zh_tw": "6670F",
         "En": "6670F"
       },
-      "Direction": 0,
+      "Direction": 1,
       "BusPosition": {
-        "PositionLon": 120.900941666667,
-        "PositionLat": 23.850835,
-        "GeoHash": "wsjzxjvmh"
+        "PositionLon": 120.68645,
+        "PositionLat": 24.139515,
+        "GeoHash": "wsmc663ny"
       },
-      "Speed": 39,
-      "Azimuth": 190,
+      "Speed": 3,
+      "Azimuth": 62,
       "DutyStatus": 2,
       "BusStatus": 0,
       "MessageType": 1,
-      "GPSTime": "2026-11-29T09:58:24+08:00",
-      "SrcRecTime": "2026-11-29T09:58:24+08:00",
-      "SrcTransTime": "2026-11-29T09:58:24+08:00",
-      "UpdateTime": "2026-11-29T09:58:28+08:00"
+      "GPSTime": "2026-11-29T18:07:56+08:00",
+      "SrcRecTime": "2026-11-29T18:07:56+08:00",
+      "SrcTransTime": "2026-11-29T18:07:56+08:00",
+      "UpdateTime": "2026-11-29T18:07:58+08:00"
     },
     {
-      "PlateNumb": "KKA-6755",
+      "PlateNumb": "990-FX",
       "OperatorID": "64",
       "OperatorNo": "0902",
       "RouteUID": "THB6670",
@@ -690,27 +466,59 @@
         "Zh_tw": "6670",
         "En": "6670"
       },
-      "SubRouteUID": "THB6670G2",
-      "SubRouteID": "6670G2",
+      "SubRouteUID": "THB6670H1",
+      "SubRouteID": "6670H1",
       "SubRouteName": {
-        "Zh_tw": "6670G",
-        "En": "6670G"
+        "Zh_tw": "6670H",
+        "En": "6670H"
       },
-      "Direction": 1,
+      "Direction": 0,
       "BusPosition": {
-        "PositionLon": 120.686031666667,
-        "PositionLat": 24.1395766666667,
-        "GeoHash": "wsmc662zh"
+        "PositionLon": 120.969205,
+        "PositionLat": 23.963825,
+        "GeoHash": "wsq02drp6"
       },
       "Speed": 0,
-      "Azimuth": 3,
+      "Azimuth": 26,
       "DutyStatus": 2,
       "BusStatus": 0,
       "MessageType": 1,
-      "GPSTime": "2026-11-29T09:17:48+08:00",
-      "SrcRecTime": "2026-11-29T09:17:48+08:00",
-      "SrcTransTime": "2026-11-29T09:17:48+08:00",
-      "UpdateTime": "2026-11-29T09:17:53+08:00"
+      "GPSTime": "2026-11-29T17:31:26+08:00",
+      "SrcRecTime": "2026-11-29T17:31:26+08:00",
+      "SrcTransTime": "2026-11-29T17:31:26+08:00",
+      "UpdateTime": "2026-11-29T17:31:28+08:00"
+    },
+    {
+      "PlateNumb": "KKZ-8686",
+      "OperatorID": "64",
+      "OperatorNo": "0902",
+      "RouteUID": "THB6670",
+      "RouteID": "6670",
+      "RouteName": {
+        "Zh_tw": "6670",
+        "En": "6670"
+      },
+      "SubRouteUID": "THB6670E1",
+      "SubRouteID": "6670E1",
+      "SubRouteName": {
+        "Zh_tw": "6670E",
+        "En": "6670E"
+      },
+      "Direction": 0,
+      "BusPosition": {
+        "PositionLon": 120.910846666667,
+        "PositionLat": 23.86684,
+        "GeoHash": "wsjzz2ud6"
+      },
+      "Speed": 22,
+      "Azimuth": 294,
+      "DutyStatus": 2,
+      "BusStatus": 0,
+      "MessageType": 1,
+      "GPSTime": "2026-11-29T17:06:15+08:00",
+      "SrcRecTime": "2026-11-29T17:06:14+08:00",
+      "SrcTransTime": "2026-11-29T17:06:14+08:00",
+      "UpdateTime": "2026-11-29T17:06:18+08:00"
     }
   ],
   "arrivals_count": 850,
@@ -740,12 +548,12 @@
       "CurrentStop": "-1",
       "DestinationStop": "312548",
       "StopSequence": 53,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -775,9 +583,9 @@
       "StopStatus": 3,
       "MessageType": 2,
       "IsLastBus": true,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -804,12 +612,12 @@
       "CurrentStop": "-1",
       "DestinationStop": "312548",
       "StopSequence": 32,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -839,9 +647,9 @@
       "StopStatus": 3,
       "MessageType": 2,
       "IsLastBus": true,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -871,9 +679,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -900,12 +708,12 @@
       "CurrentStop": "-1",
       "DestinationStop": "312548",
       "StopSequence": 76,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -935,9 +743,9 @@
       "StopStatus": 3,
       "MessageType": 2,
       "IsLastBus": true,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -967,9 +775,9 @@
       "StopStatus": 3,
       "MessageType": 2,
       "IsLastBus": true,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -999,12 +807,12 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "981-FX",
+      "PlateNumb": "-1",
       "StopUID": "THB248059",
       "StopID": "248059",
       "StopName": {
@@ -1024,17 +832,16 @@
         "En": "6670"
       },
       "Direction": 0,
-      "EstimateTime": 865,
-      "StopCountDown": 15,
-      "CurrentStop": "250846",
+      "StopCountDown": 0,
+      "CurrentStop": "-1",
       "DestinationStop": "252627",
       "StopSequence": 73,
-      "StopStatus": 0,
+      "StopStatus": 3,
       "MessageType": 2,
       "IsLastBus": true,
-      "DataTime": "2026-11-29T10:45:10+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1061,15 +868,15 @@
       "CurrentStop": "-1",
       "DestinationStop": "312548",
       "StopSequence": 30,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "KKA-6703",
+      "PlateNumb": "-1",
       "StopUID": "THB248059",
       "StopID": "248059",
       "StopName": {
@@ -1089,17 +896,16 @@
         "En": "6670A"
       },
       "Direction": 0,
-      "EstimateTime": 836,
-      "StopCountDown": 10,
-      "CurrentStop": "259015",
+      "StopCountDown": 0,
+      "CurrentStop": "-1",
       "DestinationStop": "252627",
       "StopSequence": 15,
-      "StopStatus": 0,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:42:58+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1126,12 +932,12 @@
       "CurrentStop": "-1",
       "DestinationStop": "312548",
       "StopSequence": 42,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1158,12 +964,12 @@
       "CurrentStop": "-1",
       "DestinationStop": "312548",
       "StopSequence": 30,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "986-FX",
@@ -1186,20 +992,20 @@
         "En": "6670D"
       },
       "Direction": 0,
-      "EstimateTime": 4562,
-      "StopCountDown": 14,
-      "CurrentStop": "312548",
+      "EstimateTime": 989,
+      "StopCountDown": 10,
+      "CurrentStop": "259015",
       "DestinationStop": "252627",
       "StopSequence": 15,
       "StopStatus": 0,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-11-29T10:44:54+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:02:05+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "KKA-6759",
+      "PlateNumb": "-1",
       "StopUID": "THB248059",
       "StopID": "248059",
       "StopName": {
@@ -1219,17 +1025,16 @@
         "En": "6670D"
       },
       "Direction": 1,
-      "EstimateTime": 451,
-      "StopCountDown": 7,
-      "CurrentStop": "250644",
+      "StopCountDown": 0,
+      "CurrentStop": "-1",
       "DestinationStop": "312548",
       "StopSequence": 30,
-      "StopStatus": 0,
+      "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:03+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1259,12 +1064,12 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "KKA-6736",
+      "PlateNumb": "-1",
       "StopUID": "THB248059",
       "StopID": "248059",
       "StopName": {
@@ -1284,20 +1089,19 @@
         "En": "6670H"
       },
       "Direction": 0,
-      "EstimateTime": 2481,
-      "StopCountDown": 10,
-      "CurrentStop": "259015",
+      "StopCountDown": 0,
+      "CurrentStop": "-1",
       "DestinationStop": "283436",
       "StopSequence": 15,
-      "StopStatus": 0,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:44:58+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "KKA-6753",
+      "PlateNumb": "-1",
       "StopUID": "THB248090",
       "StopID": "248090",
       "StopName": {
@@ -1317,17 +1121,16 @@
         "En": "6670F"
       },
       "Direction": 0,
-      "EstimateTime": 1252,
-      "StopCountDown": 15,
-      "CurrentStop": "248151",
+      "StopCountDown": 0,
+      "CurrentStop": "-1",
       "DestinationStop": "291919",
       "StopSequence": 30,
-      "StopStatus": 0,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:44:30+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1357,9 +1160,9 @@
       "StopStatus": 3,
       "MessageType": 2,
       "IsLastBus": true,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1389,12 +1192,12 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "981-FX",
+      "PlateNumb": "-1",
       "StopUID": "THB248144",
       "StopID": "248144",
       "StopName": {
@@ -1414,17 +1217,16 @@
         "En": "6670"
       },
       "Direction": 0,
-      "EstimateTime": 509,
-      "StopCountDown": 10,
-      "CurrentStop": "250846",
+      "StopCountDown": 0,
+      "CurrentStop": "-1",
       "DestinationStop": "252627",
       "StopSequence": 68,
-      "StopStatus": 0,
+      "StopStatus": 3,
       "MessageType": 2,
       "IsLastBus": true,
-      "DataTime": "2026-11-29T10:45:10+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1451,15 +1253,15 @@
       "CurrentStop": "-1",
       "DestinationStop": "312548",
       "StopSequence": 25,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "KKA-6703",
+      "PlateNumb": "-1",
       "StopUID": "THB248144",
       "StopID": "248144",
       "StopName": {
@@ -1479,17 +1281,16 @@
         "En": "6670A"
       },
       "Direction": 0,
-      "EstimateTime": 485,
-      "StopCountDown": 5,
-      "CurrentStop": "259015",
+      "StopCountDown": 0,
+      "CurrentStop": "-1",
       "DestinationStop": "252627",
       "StopSequence": 10,
-      "StopStatus": 0,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:42:58+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1516,12 +1317,12 @@
       "CurrentStop": "-1",
       "DestinationStop": "312548",
       "StopSequence": 37,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1548,12 +1349,12 @@
       "CurrentStop": "-1",
       "DestinationStop": "312548",
       "StopSequence": 25,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "986-FX",
@@ -1576,20 +1377,20 @@
         "En": "6670D"
       },
       "Direction": 0,
-      "EstimateTime": 4202,
-      "StopCountDown": 9,
-      "CurrentStop": "312548",
+      "EstimateTime": 617,
+      "StopCountDown": 5,
+      "CurrentStop": "259015",
       "DestinationStop": "252627",
       "StopSequence": 10,
       "StopStatus": 0,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-11-29T10:44:54+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:02:05+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "KKA-6759",
+      "PlateNumb": "-1",
       "StopUID": "THB248144",
       "StopID": "248144",
       "StopName": {
@@ -1609,17 +1410,16 @@
         "En": "6670D"
       },
       "Direction": 1,
-      "EstimateTime": 84,
-      "StopCountDown": 2,
-      "CurrentStop": "250644",
+      "StopCountDown": 0,
+      "CurrentStop": "-1",
       "DestinationStop": "312548",
       "StopSequence": 25,
-      "StopStatus": 0,
+      "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:03+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1649,12 +1449,12 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "KKA-6736",
+      "PlateNumb": "-1",
       "StopUID": "THB248144",
       "StopID": "248144",
       "StopName": {
@@ -1674,20 +1474,19 @@
         "En": "6670H"
       },
       "Direction": 0,
-      "EstimateTime": 2102,
-      "StopCountDown": 5,
-      "CurrentStop": "259015",
+      "StopCountDown": 0,
+      "CurrentStop": "-1",
       "DestinationStop": "283436",
       "StopSequence": 10,
-      "StopStatus": 0,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:44:58+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "981-FX",
+      "PlateNumb": "-1",
       "StopUID": "THB248151",
       "StopID": "248151",
       "StopName": {
@@ -1707,20 +1506,19 @@
         "En": "6670"
       },
       "Direction": 0,
-      "EstimateTime": 2278,
-      "StopCountDown": 32,
-      "CurrentStop": "250846",
+      "StopCountDown": 0,
+      "CurrentStop": "-1",
       "DestinationStop": "252627",
       "StopSequence": 90,
-      "StopStatus": 0,
+      "StopStatus": 3,
       "MessageType": 2,
       "IsLastBus": true,
-      "DataTime": "2026-11-29T10:45:10+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "KKA-6703",
+      "PlateNumb": "-1",
       "StopUID": "THB248151",
       "StopID": "248151",
       "StopName": {
@@ -1740,20 +1538,19 @@
         "En": "6670A"
       },
       "Direction": 0,
-      "EstimateTime": 2198,
-      "StopCountDown": 27,
-      "CurrentStop": "259015",
+      "StopCountDown": 0,
+      "CurrentStop": "-1",
       "DestinationStop": "252627",
       "StopSequence": 32,
-      "StopStatus": 0,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:42:58+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "KKA-6765",
+      "PlateNumb": "-1",
       "StopUID": "THB248151",
       "StopID": "248151",
       "StopName": {
@@ -1773,17 +1570,16 @@
         "En": "6670B"
       },
       "Direction": 0,
-      "EstimateTime": 3372,
-      "StopCountDown": 10,
-      "CurrentStop": "259015",
+      "StopCountDown": 0,
+      "CurrentStop": "-1",
       "DestinationStop": "252627",
       "StopSequence": 15,
-      "StopStatus": 0,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:44:57+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1810,15 +1606,15 @@
       "CurrentStop": "-1",
       "DestinationStop": "252627",
       "StopSequence": 26,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "KKA-6713",
+      "PlateNumb": "986-FX",
       "StopUID": "THB248151",
       "StopID": "248151",
       "StopName": {
@@ -1838,17 +1634,17 @@
         "En": "6670D"
       },
       "Direction": 0,
-      "EstimateTime": 151,
-      "StopCountDown": 2,
-      "CurrentStop": "258114",
+      "EstimateTime": 2411,
+      "StopCountDown": 27,
+      "CurrentStop": "259015",
       "DestinationStop": "252627",
       "StopSequence": 32,
       "StopStatus": 0,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-11-29T10:43:57+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:02:05+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1875,12 +1671,12 @@
       "CurrentStop": "-1",
       "DestinationStop": "252627",
       "StopSequence": 13,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1907,15 +1703,15 @@
       "CurrentStop": "-1",
       "DestinationStop": "291919",
       "StopSequence": 15,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "981-FX",
+      "PlateNumb": "-1",
       "StopUID": "THB248185",
       "StopID": "248185",
       "StopName": {
@@ -1935,20 +1731,19 @@
         "En": "6670"
       },
       "Direction": 0,
-      "EstimateTime": 2826,
-      "StopCountDown": 41,
-      "CurrentStop": "250846",
+      "StopCountDown": 0,
+      "CurrentStop": "-1",
       "DestinationStop": "252627",
       "StopSequence": 99,
-      "StopStatus": 0,
+      "StopStatus": 3,
       "MessageType": 2,
       "IsLastBus": true,
-      "DataTime": "2026-11-29T10:45:10+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "KKA-6768",
+      "PlateNumb": "-1",
       "StopUID": "THB248185",
       "StopID": "248185",
       "StopName": {
@@ -1968,20 +1763,19 @@
         "En": "6670A"
       },
       "Direction": 0,
-      "EstimateTime": 183,
-      "StopCountDown": 4,
-      "CurrentStop": "276967",
+      "StopCountDown": 0,
+      "CurrentStop": "-1",
       "DestinationStop": "252627",
       "StopSequence": 53,
-      "StopStatus": 0,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:03+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "KKA-6765",
+      "PlateNumb": "-1",
       "StopUID": "THB248185",
       "StopID": "248185",
       "StopName": {
@@ -2001,17 +1795,16 @@
         "En": "6670B"
       },
       "Direction": 0,
-      "EstimateTime": 3923,
-      "StopCountDown": 19,
-      "CurrentStop": "259015",
+      "StopCountDown": 0,
+      "CurrentStop": "-1",
       "DestinationStop": "252627",
       "StopSequence": 24,
-      "StopStatus": 0,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:44:57+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2038,15 +1831,15 @@
       "CurrentStop": "-1",
       "DestinationStop": "252627",
       "StopSequence": 35,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "KKA-6713",
+      "PlateNumb": "986-FX",
       "StopUID": "THB248185",
       "StopID": "248185",
       "StopName": {
@@ -2066,20 +1859,20 @@
         "En": "6670D"
       },
       "Direction": 0,
-      "EstimateTime": 690,
-      "StopCountDown": 11,
-      "CurrentStop": "258114",
+      "EstimateTime": 2964,
+      "StopCountDown": 36,
+      "CurrentStop": "259015",
       "DestinationStop": "252627",
       "StopSequence": 41,
       "StopStatus": 0,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-11-29T10:43:57+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:02:05+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "KKZ-8686",
+      "PlateNumb": "-1",
       "StopUID": "THB248185",
       "StopID": "248185",
       "StopName": {
@@ -2099,20 +1892,19 @@
         "En": "6670E"
       },
       "Direction": 0,
-      "EstimateTime": 149,
-      "StopCountDown": 4,
-      "CurrentStop": "276967",
+      "StopCountDown": 0,
+      "CurrentStop": "-1",
       "DestinationStop": "252627",
       "StopSequence": 22,
-      "StopStatus": 0,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:16+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "KKA-6753",
+      "PlateNumb": "-1",
       "StopUID": "THB248185",
       "StopID": "248185",
       "StopName": {
@@ -2132,20 +1924,19 @@
         "En": "6670F"
       },
       "Direction": 0,
-      "EstimateTime": 541,
-      "StopCountDown": 9,
-      "CurrentStop": "248151",
+      "StopCountDown": 0,
+      "CurrentStop": "-1",
       "DestinationStop": "291919",
       "StopSequence": 24,
-      "StopStatus": 0,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:44:30+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "981-FX",
+      "PlateNumb": "-1",
       "StopUID": "THB248188",
       "StopID": "248188",
       "StopName": {
@@ -2165,20 +1956,19 @@
         "En": "6670"
       },
       "Direction": 0,
-      "EstimateTime": 2880,
-      "StopCountDown": 42,
-      "CurrentStop": "250846",
+      "StopCountDown": 0,
+      "CurrentStop": "-1",
       "DestinationStop": "252627",
       "StopSequence": 100,
-      "StopStatus": 0,
+      "StopStatus": 3,
       "MessageType": 2,
       "IsLastBus": true,
-      "DataTime": "2026-11-29T10:45:10+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "KKA-6768",
+      "PlateNumb": "-1",
       "StopUID": "THB248188",
       "StopID": "248188",
       "StopName": {
@@ -2198,20 +1988,19 @@
         "En": "6670A"
       },
       "Direction": 0,
-      "EstimateTime": 228,
-      "StopCountDown": 5,
-      "CurrentStop": "276967",
+      "StopCountDown": 0,
+      "CurrentStop": "-1",
       "DestinationStop": "252627",
       "StopSequence": 54,
-      "StopStatus": 0,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:03+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "KKA-6765",
+      "PlateNumb": "-1",
       "StopUID": "THB248188",
       "StopID": "248188",
       "StopName": {
@@ -2231,17 +2020,16 @@
         "En": "6670B"
       },
       "Direction": 0,
-      "EstimateTime": 3960,
-      "StopCountDown": 20,
-      "CurrentStop": "259015",
+      "StopCountDown": 0,
+      "CurrentStop": "-1",
       "DestinationStop": "252627",
       "StopSequence": 25,
-      "StopStatus": 0,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:44:57+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2268,15 +2056,15 @@
       "CurrentStop": "-1",
       "DestinationStop": "252627",
       "StopSequence": 36,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "KKA-6713",
+      "PlateNumb": "986-FX",
       "StopUID": "THB248188",
       "StopID": "248188",
       "StopName": {
@@ -2296,20 +2084,20 @@
         "En": "6670D"
       },
       "Direction": 0,
-      "EstimateTime": 726,
-      "StopCountDown": 12,
-      "CurrentStop": "258114",
+      "EstimateTime": 2998,
+      "StopCountDown": 37,
+      "CurrentStop": "259015",
       "DestinationStop": "252627",
       "StopSequence": 42,
       "StopStatus": 0,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-11-29T10:43:57+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:02:05+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "KKZ-8686",
+      "PlateNumb": "-1",
       "StopUID": "THB248188",
       "StopID": "248188",
       "StopName": {
@@ -2329,20 +2117,19 @@
         "En": "6670E"
       },
       "Direction": 0,
-      "EstimateTime": 185,
-      "StopCountDown": 5,
-      "CurrentStop": "276967",
+      "StopCountDown": 0,
+      "CurrentStop": "-1",
       "DestinationStop": "252627",
       "StopSequence": 23,
-      "StopStatus": 0,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:16+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "KKA-6753",
+      "PlateNumb": "-1",
       "StopUID": "THB248188",
       "StopID": "248188",
       "StopName": {
@@ -2362,17 +2149,16 @@
         "En": "6670F"
       },
       "Direction": 0,
-      "EstimateTime": 587,
-      "StopCountDown": 10,
-      "CurrentStop": "248151",
+      "StopCountDown": 0,
+      "CurrentStop": "-1",
       "DestinationStop": "291919",
       "StopSequence": 25,
-      "StopStatus": 0,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:44:30+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2399,12 +2185,12 @@
       "CurrentStop": "-1",
       "DestinationStop": "312548",
       "StopSequence": 5,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2431,12 +2217,12 @@
       "CurrentStop": "-1",
       "DestinationStop": "312548",
       "StopSequence": 5,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2463,12 +2249,12 @@
       "CurrentStop": "-1",
       "DestinationStop": "312548",
       "StopSequence": 5,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2495,12 +2281,12 @@
       "CurrentStop": "-1",
       "DestinationStop": "312548",
       "StopSequence": 5,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2530,9 +2316,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2559,12 +2345,12 @@
       "CurrentStop": "-1",
       "DestinationStop": "294744",
       "StopSequence": 5,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2591,12 +2377,12 @@
       "CurrentStop": "-1",
       "DestinationStop": "312548",
       "StopSequence": 7,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2623,12 +2409,12 @@
       "CurrentStop": "-1",
       "DestinationStop": "312548",
       "StopSequence": 1,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2655,12 +2441,12 @@
       "CurrentStop": "-1",
       "DestinationStop": "312548",
       "StopSequence": 1,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2687,12 +2473,12 @@
       "CurrentStop": "-1",
       "DestinationStop": "312548",
       "StopSequence": 1,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2719,12 +2505,12 @@
       "CurrentStop": "-1",
       "DestinationStop": "312548",
       "StopSequence": 1,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2754,9 +2540,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2783,12 +2569,12 @@
       "CurrentStop": "-1",
       "DestinationStop": "294744",
       "StopSequence": 1,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2815,15 +2601,15 @@
       "CurrentStop": "-1",
       "DestinationStop": "312548",
       "StopSequence": 3,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "981-FX",
+      "PlateNumb": "-1",
       "StopUID": "THB248251",
       "StopID": "248251",
       "StopName": {
@@ -2843,17 +2629,16 @@
         "En": "6670"
       },
       "Direction": 0,
-      "EstimateTime": 1511,
-      "StopCountDown": 22,
-      "CurrentStop": "250846",
+      "StopCountDown": 0,
+      "CurrentStop": "-1",
       "DestinationStop": "252627",
       "StopSequence": 80,
-      "StopStatus": 0,
+      "StopStatus": 3,
       "MessageType": 2,
       "IsLastBus": true,
-      "DataTime": "2026-11-29T10:45:10+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2880,15 +2665,15 @@
       "CurrentStop": "-1",
       "DestinationStop": "312548",
       "StopSequence": 37,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "KKA-6703",
+      "PlateNumb": "-1",
       "StopUID": "THB248251",
       "StopID": "248251",
       "StopName": {
@@ -2908,17 +2693,16 @@
         "En": "6670A"
       },
       "Direction": 0,
-      "EstimateTime": 1405,
-      "StopCountDown": 17,
-      "CurrentStop": "259015",
+      "StopCountDown": 0,
+      "CurrentStop": "-1",
       "DestinationStop": "252627",
       "StopSequence": 22,
-      "StopStatus": 0,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:42:58+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2945,12 +2729,12 @@
       "CurrentStop": "-1",
       "DestinationStop": "312548",
       "StopSequence": 49,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2977,12 +2761,12 @@
       "CurrentStop": "-1",
       "DestinationStop": "252627",
       "StopSequence": 16,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "986-FX",
@@ -3005,20 +2789,20 @@
         "En": "6670D"
       },
       "Direction": 0,
-      "EstimateTime": 5234,
-      "StopCountDown": 21,
-      "CurrentStop": "312548",
+      "EstimateTime": 1645,
+      "StopCountDown": 17,
+      "CurrentStop": "259015",
       "DestinationStop": "252627",
       "StopSequence": 22,
       "StopStatus": 0,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-11-29T10:44:54+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:02:05+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "KKA-6759",
+      "PlateNumb": "KKA-6725",
       "StopUID": "THB248251",
       "StopID": "248251",
       "StopName": {
@@ -3038,17 +2822,17 @@
         "En": "6670D"
       },
       "Direction": 1,
-      "EstimateTime": 1291,
-      "StopCountDown": 14,
-      "CurrentStop": "250644",
+      "EstimateTime": 269,
+      "StopCountDown": 5,
+      "CurrentStop": "248493",
       "DestinationStop": "312548",
       "StopSequence": 37,
       "StopStatus": 0,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:03+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:02:59+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -3078,9 +2862,9 @@
       "StopStatus": 3,
       "MessageType": 2,
       "IsLastBus": true,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -3107,15 +2891,15 @@
       "CurrentStop": "-1",
       "DestinationStop": "312548",
       "StopSequence": 7,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "981-FX",
+      "PlateNumb": "-1",
       "StopUID": "THB248269",
       "StopID": "248269",
       "StopName": {
@@ -3135,20 +2919,19 @@
         "En": "6670"
       },
       "Direction": 0,
-      "EstimateTime": 1884,
-      "StopCountDown": 27,
-      "CurrentStop": "250846",
+      "StopCountDown": 0,
+      "CurrentStop": "-1",
       "DestinationStop": "252627",
       "StopSequence": 85,
-      "StopStatus": 0,
+      "StopStatus": 3,
       "MessageType": 2,
       "IsLastBus": true,
-      "DataTime": "2026-11-29T10:45:10+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "KKA-6703",
+      "PlateNumb": "-1",
       "StopUID": "THB248269",
       "StopID": "248269",
       "StopName": {
@@ -3168,20 +2951,19 @@
         "En": "6670A"
       },
       "Direction": 0,
-      "EstimateTime": 1794,
-      "StopCountDown": 22,
-      "CurrentStop": "259015",
+      "StopCountDown": 0,
+      "CurrentStop": "-1",
       "DestinationStop": "252627",
       "StopSequence": 27,
-      "StopStatus": 0,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:42:58+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "KKA-6765",
+      "PlateNumb": "-1",
       "StopUID": "THB248269",
       "StopID": "248269",
       "StopName": {
@@ -3201,17 +2983,16 @@
         "En": "6670B"
       },
       "Direction": 0,
-      "EstimateTime": 2493,
-      "StopCountDown": 5,
-      "CurrentStop": "259015",
+      "StopCountDown": 0,
+      "CurrentStop": "-1",
       "DestinationStop": "252627",
       "StopSequence": 10,
-      "StopStatus": 0,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:44:57+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -3238,12 +3019,12 @@
       "CurrentStop": "-1",
       "DestinationStop": "252627",
       "StopSequence": 21,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "986-FX",
@@ -3266,17 +3047,17 @@
         "En": "6670D"
       },
       "Direction": 0,
-      "EstimateTime": 5639,
-      "StopCountDown": 26,
-      "CurrentStop": "312548",
+      "EstimateTime": 2037,
+      "StopCountDown": 22,
+      "CurrentStop": "259015",
       "DestinationStop": "252627",
       "StopSequence": 27,
       "StopStatus": 0,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-11-29T10:44:54+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:02:05+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -3303,12 +3084,12 @@
       "CurrentStop": "-1",
       "DestinationStop": "252627",
       "StopSequence": 8,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -3335,15 +3116,15 @@
       "CurrentStop": "-1",
       "DestinationStop": "291919",
       "StopSequence": 10,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "981-FX",
+      "PlateNumb": "-1",
       "StopUID": "THB248287",
       "StopID": "248287",
       "StopName": {
@@ -3363,17 +3144,16 @@
         "En": "6670"
       },
       "Direction": 0,
-      "EstimateTime": 1283,
-      "StopCountDown": 18,
-      "CurrentStop": "250846",
+      "StopCountDown": 0,
+      "CurrentStop": "-1",
       "DestinationStop": "252627",
       "StopSequence": 76,
-      "StopStatus": 0,
+      "StopStatus": 3,
       "MessageType": 2,
       "IsLastBus": true,
-      "DataTime": "2026-11-29T10:45:10+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -3400,15 +3180,15 @@
       "CurrentStop": "-1",
       "DestinationStop": "312548",
       "StopSequence": 33,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "KKA-6703",
+      "PlateNumb": "-1",
       "StopUID": "THB248287",
       "StopID": "248287",
       "StopName": {
@@ -3428,17 +3208,16 @@
         "En": "6670A"
       },
       "Direction": 0,
-      "EstimateTime": 1173,
-      "StopCountDown": 13,
-      "CurrentStop": "259015",
+      "StopCountDown": 0,
+      "CurrentStop": "-1",
       "DestinationStop": "252627",
       "StopSequence": 18,
-      "StopStatus": 0,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:42:58+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -3465,12 +3244,12 @@
       "CurrentStop": "-1",
       "DestinationStop": "312548",
       "StopSequence": 45,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -3497,12 +3276,12 @@
       "CurrentStop": "-1",
       "DestinationStop": "252627",
       "StopSequence": 12,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "986-FX",
@@ -3525,20 +3304,20 @@
         "En": "6670D"
       },
       "Direction": 0,
-      "EstimateTime": 4992,
-      "StopCountDown": 17,
-      "CurrentStop": "312548",
+      "EstimateTime": 1421,
+      "StopCountDown": 13,
+      "CurrentStop": "259015",
       "DestinationStop": "252627",
       "StopSequence": 18,
       "StopStatus": 0,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-11-29T10:44:54+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:02:05+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "KKA-6759",
+      "PlateNumb": "KKA-6725",
       "StopUID": "THB248287",
       "StopID": "248287",
       "StopName": {
@@ -3558,17 +3337,17 @@
         "En": "6670D"
       },
       "Direction": 1,
-      "EstimateTime": 1059,
-      "StopCountDown": 10,
-      "CurrentStop": "250644",
+      "EstimateTime": 43,
+      "StopCountDown": 1,
+      "CurrentStop": "248493",
       "DestinationStop": "312548",
       "StopSequence": 33,
       "StopStatus": 0,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:03+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:02:59+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -3598,9 +3377,9 @@
       "StopStatus": 3,
       "MessageType": 2,
       "IsLastBus": true,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -3627,15 +3406,15 @@
       "CurrentStop": "-1",
       "DestinationStop": "312548",
       "StopSequence": 3,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "KKA-6703",
+      "PlateNumb": "-1",
       "StopUID": "THB248294",
       "StopID": "248294",
       "StopName": {
@@ -3655,17 +3434,16 @@
         "En": "6670A"
       },
       "Direction": 0,
-      "EstimateTime": 2863,
-      "StopCountDown": 38,
-      "CurrentStop": "259015",
+      "StopCountDown": 0,
+      "CurrentStop": "-1",
       "DestinationStop": "252627",
       "StopSequence": 43,
-      "StopStatus": 0,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:42:58+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -3692,12 +3470,12 @@
       "CurrentStop": "-1",
       "DestinationStop": "312548",
       "StopSequence": 14,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -3724,12 +3502,12 @@
       "CurrentStop": "-1",
       "DestinationStop": "312548",
       "StopSequence": 2,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -3759,9 +3537,9 @@
       "StopStatus": 3,
       "MessageType": 2,
       "IsLastBus": true,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -3791,12 +3569,12 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "981-FX",
+      "PlateNumb": "-1",
       "StopUID": "THB248384",
       "StopID": "248384",
       "StopName": {
@@ -3816,20 +3594,19 @@
         "En": "6670"
       },
       "Direction": 0,
-      "EstimateTime": 2921,
-      "StopCountDown": 43,
-      "CurrentStop": "250846",
+      "StopCountDown": 0,
+      "CurrentStop": "-1",
       "DestinationStop": "252627",
       "StopSequence": 101,
-      "StopStatus": 0,
+      "StopStatus": 3,
       "MessageType": 2,
       "IsLastBus": true,
-      "DataTime": "2026-11-29T10:45:10+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "KKA-6768",
+      "PlateNumb": "-1",
       "StopUID": "THB248384",
       "StopID": "248384",
       "StopName": {
@@ -3849,20 +3626,19 @@
         "En": "6670A"
       },
       "Direction": 0,
-      "EstimateTime": 253,
-      "StopCountDown": 6,
-      "CurrentStop": "276967",
+      "StopCountDown": 0,
+      "CurrentStop": "-1",
       "DestinationStop": "252627",
       "StopSequence": 55,
-      "StopStatus": 0,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:03+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "KKA-6765",
+      "PlateNumb": "-1",
       "StopUID": "THB248384",
       "StopID": "248384",
       "StopName": {
@@ -3882,17 +3658,16 @@
         "En": "6670B"
       },
       "Direction": 0,
-      "EstimateTime": 3985,
-      "StopCountDown": 21,
-      "CurrentStop": "259015",
+      "StopCountDown": 0,
+      "CurrentStop": "-1",
       "DestinationStop": "252627",
       "StopSequence": 26,
-      "StopStatus": 0,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:44:57+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -3919,15 +3694,15 @@
       "CurrentStop": "-1",
       "DestinationStop": "252627",
       "StopSequence": 37,
-      "StopStatus": 1,
+      "StopStatus": 3,
       "MessageType": 2,
-      "IsLastBus": false,
-      "DataTime": "2026-11-29T10:45:44+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "IsLastBus": true,
+      "DataTime": "2026-11-29T19:03:17+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     },
     {
-      "PlateNumb": "KKA-6713",
+      "PlateNumb": "986-FX",
       "StopUID": "THB248384",
       "StopID": "248384",
       "StopName": {
@@ -3947,17 +3722,17 @@
         "En": "6670D"
       },
       "Direction": 0,
-      "EstimateTime": 753,
-      "StopCountDown": 13,
-      "CurrentStop": "258114",
+      "EstimateTime": 3028,
+      "StopCountDown": 38,
+      "CurrentStop": "259015",
       "DestinationStop": "252627",
       "StopSequence": 43,
       "StopStatus": 0,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-11-29T10:43:57+08:00",
-      "SrcTransTime": "2026-11-29T10:45:47+08:00",
-      "UpdateTime": "2026-11-29T10:45:53+08:00"
+      "DataTime": "2026-11-29T19:02:05+08:00",
+      "SrcTransTime": "2026-11-29T19:03:19+08:00",
+      "UpdateTime": "2026-11-29T19:03:23+08:00"
     }
   ]
 }
