@@ -1,54 +1,78 @@
 {
-  "snapshot_timestamp": "2026-12-02 06:28:58",
+  "snapshot_timestamp": "2026-12-02 20:49:03",
   "is_operating": true,
   "fleet": {
-    "total_active": 6,
-    "outbound_count": 1,
+    "total_active": 10,
+    "outbound_count": 5,
     "inbound_count": 5,
-    "max_speed_kmh": 44.0,
-    "avg_speed_kmh": 7.3,
+    "max_speed_kmh": 101.0,
+    "avg_speed_kmh": 16.6,
     "buses": [
       {
-        "plate": "932-FX",
+        "plate": "KKA-6711",
+        "subroute": "6670G",
+        "speed_kmh": 101.0,
+        "direction": "去程 (往日月潭)"
+      },
+      {
+        "plate": "957-FX",
+        "subroute": "6670D",
+        "speed_kmh": 0.0,
+        "direction": "返程 (往台中高鐵)"
+      },
+      {
+        "plate": "952-FX",
+        "subroute": "6670G",
+        "speed_kmh": 58.0,
+        "direction": "去程 (往日月潭)"
+      },
+      {
+        "plate": "KKA-6715",
+        "subroute": "6670D",
+        "speed_kmh": 4.0,
+        "direction": "去程 (往日月潭)"
+      },
+      {
+        "plate": "933-FX",
+        "subroute": "6670D",
+        "speed_kmh": 0.0,
+        "direction": "返程 (往台中高鐵)"
+      },
+      {
+        "plate": "KKA-6736",
+        "subroute": "6670H",
+        "speed_kmh": 0.0,
+        "direction": "返程 (往台中高鐵)"
+      },
+      {
+        "plate": "KKA-6759",
         "subroute": "6670D",
         "speed_kmh": 0.0,
         "direction": "去程 (往日月潭)"
       },
       {
-        "plate": "999-FX",
+        "plate": "986-FX",
         "subroute": "6670",
         "speed_kmh": 0.0,
         "direction": "返程 (往台中高鐵)"
       },
       {
-        "plate": "KKA-6712",
-        "subroute": "6670G",
-        "speed_kmh": 44.0,
-        "direction": "返程 (往台中高鐵)"
-      },
-      {
-        "plate": "955-FX",
-        "subroute": "6670G",
-        "speed_kmh": 0.0,
-        "direction": "返程 (往台中高鐵)"
-      },
-      {
-        "plate": "KKZ-8672",
-        "subroute": "6670E",
-        "speed_kmh": 0.0,
-        "direction": "返程 (往台中高鐵)"
-      },
-      {
-        "plate": "KKA-6703",
+        "plate": "910-U7",
         "subroute": "6670H",
+        "speed_kmh": 3.0,
+        "direction": "去程 (往日月潭)"
+      },
+      {
+        "plate": "983-FX",
+        "subroute": "6670A",
         "speed_kmh": 0.0,
         "direction": "返程 (往台中高鐵)"
       }
     ]
   },
   "dispatch_status": {
-    "hri_index": 0.28,
-    "hri_rating": "穩定 (平峰時段)",
+    "hri_index": 0.26,
+    "hri_rating": "優良 (綠燈班距高度均勻)",
     "bunching_incident_count": 0,
     "bunching_incidents": []
   },
@@ -62,5 +86,5 @@
     "tree_annual_equiv": 124,
     "replaced_car_km": 7915
   },
-  "executive_narrative": "走廊目前處於實時營運中，共 6 輛車在線 (去程 1 輛 / 返程 5 輛)，走廊最高車速 44.0 km/h。班距變異係數 HRI 為 0.28 (表現優良，全線車距均勻)。今日累計已協助減碳 1,488 kg CO₂。"
+  "executive_narrative": "走廊目前處於實時營運中，共 10 輛車在線 (去程 5 輛 / 返程 5 輛)，走廊最高車速 101.0 km/h。班距變異係數 HRI 為 0.26 (表現優良，全線車距均勻)。今日累計已協助減碳 1,488 kg CO₂。"
 }
