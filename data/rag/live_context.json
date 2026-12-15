@@ -1,26 +1,149 @@
 {
-  "snapshot_timestamp": "2026-12-14 23:40:52",
+  "snapshot_timestamp": "2026-12-15 19:46:56",
   "is_operating": true,
   "fleet": {
-    "total_active": 1,
-    "outbound_count": 1,
-    "inbound_count": 0,
-    "max_speed_kmh": 31.0,
-    "avg_speed_kmh": 31.0,
+    "total_active": 13,
+    "outbound_count": 6,
+    "inbound_count": 7,
+    "max_speed_kmh": 103.0,
+    "avg_speed_kmh": 24.9,
     "buses": [
       {
-        "plate": "933-FX",
-        "subroute": "6670G",
-        "speed_kmh": 31.0,
+        "plate": "910-U7",
+        "subroute": "6670H",
+        "speed_kmh": 103.0,
         "direction": "去程 (往日月潭)"
+      },
+      {
+        "plate": "933-FX",
+        "subroute": "6670D",
+        "speed_kmh": 58.0,
+        "direction": "去程 (往日月潭)"
+      },
+      {
+        "plate": "KKA-6755",
+        "subroute": "6670D",
+        "speed_kmh": 27.0,
+        "direction": "返程 (往台中高鐵)"
+      },
+      {
+        "plate": "KKA-6768",
+        "subroute": "6670",
+        "speed_kmh": 28.0,
+        "direction": "返程 (往台中高鐵)"
+      },
+      {
+        "plate": "KKA-6711",
+        "subroute": "6670D",
+        "speed_kmh": 49.0,
+        "direction": "返程 (往台中高鐵)"
+      },
+      {
+        "plate": "KKA-6712",
+        "subroute": "6670G",
+        "speed_kmh": 14.0,
+        "direction": "去程 (往日月潭)"
+      },
+      {
+        "plate": "953-FX",
+        "subroute": "6670D",
+        "speed_kmh": 13.0,
+        "direction": "去程 (往日月潭)"
+      },
+      {
+        "plate": "KKA-6766",
+        "subroute": "6670H",
+        "speed_kmh": 0.0,
+        "direction": "返程 (往台中高鐵)"
+      },
+      {
+        "plate": "KKA-6767",
+        "subroute": "6670A",
+        "speed_kmh": 5.0,
+        "direction": "返程 (往台中高鐵)"
+      },
+      {
+        "plate": "952-FX",
+        "subroute": "6670H",
+        "speed_kmh": 8.0,
+        "direction": "去程 (往日月潭)"
+      },
+      {
+        "plate": "978-FX",
+        "subroute": "6670H",
+        "speed_kmh": 0.0,
+        "direction": "去程 (往日月潭)"
+      },
+      {
+        "plate": "KKA-6752",
+        "subroute": "6670A",
+        "speed_kmh": 19.0,
+        "direction": "返程 (往台中高鐵)"
+      },
+      {
+        "plate": "KKZ-8672",
+        "subroute": "6670B",
+        "speed_kmh": 0.0,
+        "direction": "返程 (往台中高鐵)"
       }
     ]
   },
   "dispatch_status": {
-    "hri_index": 0.28,
-    "hri_rating": "穩定 (平峰時段)",
-    "bunching_incident_count": 0,
-    "bunching_incidents": []
+    "hri_index": 0.42,
+    "hri_rating": "警戒 (班距受串車擾動)",
+    "bunching_incident_count": 5,
+    "bunching_incidents": [
+      {
+        "direction": "去程 (往日月潭)",
+        "lead_bus": "910-U7",
+        "trail_bus": "KKA-6712",
+        "lead_speed_kmh": 103.0,
+        "trail_speed_kmh": 14.0,
+        "distance_km": 3.14,
+        "headway_min": 5.4,
+        "sop_advice": "令後車【KKA-6712】於中繼『埔里轉運站』延長停等 3~5 分鐘調節時距；前車【910-U7】於非主要招呼站只下不上維持巡航。"
+      },
+      {
+        "direction": "返程 (往台中高鐵)",
+        "lead_bus": "KKA-6766",
+        "trail_bus": "KKA-6768",
+        "lead_speed_kmh": 0.0,
+        "trail_speed_kmh": 28.0,
+        "distance_km": 0.58,
+        "headway_min": 1.0,
+        "sop_advice": "令後車【KKA-6768】於中繼『埔里轉運站』延長停等 3~5 分鐘調節時距；前車【KKA-6766】於非主要招呼站只下不上維持巡航。"
+      },
+      {
+        "direction": "返程 (往台中高鐵)",
+        "lead_bus": "KKA-6767",
+        "trail_bus": "KKA-6768",
+        "lead_speed_kmh": 5.0,
+        "trail_speed_kmh": 28.0,
+        "distance_km": 0.75,
+        "headway_min": 1.3,
+        "sop_advice": "令後車【KKA-6768】於中繼『埔里轉運站』延長停等 3~5 分鐘調節時距；前車【KKA-6767】於非主要招呼站只下不上維持巡航。"
+      },
+      {
+        "direction": "返程 (往台中高鐵)",
+        "lead_bus": "KKA-6752",
+        "trail_bus": "KKA-6768",
+        "lead_speed_kmh": 19.0,
+        "trail_speed_kmh": 28.0,
+        "distance_km": 0.6,
+        "headway_min": 1.0,
+        "sop_advice": "令後車【KKA-6768】於中繼『埔里轉運站』延長停等 3~5 分鐘調節時距；前車【KKA-6752】於非主要招呼站只下不上維持巡航。"
+      },
+      {
+        "direction": "返程 (往台中高鐵)",
+        "lead_bus": "KKZ-8672",
+        "trail_bus": "KKA-6768",
+        "lead_speed_kmh": 0.0,
+        "trail_speed_kmh": 28.0,
+        "distance_km": 0.58,
+        "headway_min": 1.0,
+        "sop_advice": "令後車【KKA-6768】於中繼『埔里轉運站』延長停等 3~5 分鐘調節時距；前車【KKZ-8672】於非主要招呼站只下不上維持巡航。"
+      }
+    ]
   },
   "hub_arrivals": {
     "hsr_taichung": [],
@@ -32,5 +155,5 @@
     "tree_annual_equiv": 124,
     "replaced_car_km": 7915
   },
-  "executive_narrative": "走廊目前處於實時營運中，共 1 輛車在線 (去程 1 輛 / 返程 0 輛)，走廊最高車速 31.0 km/h。班距變異係數 HRI 為 0.28 (表現優良，全線車距均勻)。今日累計已協助減碳 1,488 kg CO₂。"
+  "executive_narrative": "走廊目前處於實時營運中，共 13 輛車在線。偵測到 5 起串車警報（KKA-6712 逼近 910-U7，距離僅 3.14 km）。行控系統已建議啟動 SOP，令後車在埔里轉運站延長停等 3~5 分鐘以拉開車距。全線 HRI 班距變異指數為 0.42。"
 }
