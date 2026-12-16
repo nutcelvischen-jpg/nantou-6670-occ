@@ -1,13 +1,142 @@
 {
-  "sync_time": "2026-12-17T03:39:10.818792+08:00",
-  "sync_time_str": "2026-12-17 03:39:10",
+  "sync_time": "2026-12-17T06:27:41.370576+08:00",
+  "sync_time_str": "2026-12-17 06:27:41",
   "route_id": "6670",
   "route_name": "台灣好行日月潭線",
-  "status": "off_duty",
-  "is_operating": false,
-  "message": "全線已收班（TDX 實時狀態：末班車已過，目前無營運車輛）",
-  "bus_count": 0,
-  "buses": [],
+  "status": "operating",
+  "is_operating": true,
+  "message": "即時營運中：全線共有 4 輛車在線",
+  "bus_count": 4,
+  "buses": [
+    {
+      "PlateNumb": "KKA-6738",
+      "OperatorID": "64",
+      "OperatorNo": "0902",
+      "RouteUID": "THB6670",
+      "RouteID": "6670",
+      "RouteName": {
+        "Zh_tw": "6670",
+        "En": "6670"
+      },
+      "SubRouteUID": "THB6670G2",
+      "SubRouteID": "6670G2",
+      "SubRouteName": {
+        "Zh_tw": "6670G",
+        "En": "6670G"
+      },
+      "Direction": 1,
+      "BusPosition": {
+        "PositionLon": 120.845283333333,
+        "PositionLat": 24.0256216666667,
+        "GeoHash": "wsmbtvsz7"
+      },
+      "Speed": 0,
+      "Azimuth": 283,
+      "DutyStatus": 1,
+      "BusStatus": 0,
+      "MessageType": 1,
+      "GPSTime": "2026-12-17T06:27:36+08:00",
+      "SrcRecTime": "2026-12-17T06:27:36+08:00",
+      "SrcTransTime": "2026-12-17T06:27:36+08:00",
+      "UpdateTime": "2026-12-17T06:27:41+08:00"
+    },
+    {
+      "PlateNumb": "975-FX",
+      "OperatorID": "64",
+      "OperatorNo": "0902",
+      "RouteUID": "THB6670",
+      "RouteID": "6670",
+      "RouteName": {
+        "Zh_tw": "6670",
+        "En": "6670"
+      },
+      "SubRouteUID": "THB6670D1",
+      "SubRouteID": "6670D1",
+      "SubRouteName": {
+        "Zh_tw": "6670D",
+        "En": "6670D"
+      },
+      "Direction": 0,
+      "BusPosition": {
+        "PositionLon": 120.964555,
+        "PositionLat": 23.9673683333333,
+        "GeoHash": "wsq02e5sn"
+      },
+      "Speed": 27,
+      "Azimuth": 74,
+      "DutyStatus": 1,
+      "BusStatus": 0,
+      "MessageType": 1,
+      "GPSTime": "2026-12-17T06:27:33+08:00",
+      "SrcRecTime": "2026-12-17T06:27:33+08:00",
+      "SrcTransTime": "2026-12-17T06:27:33+08:00",
+      "UpdateTime": "2026-12-17T06:27:36+08:00"
+    },
+    {
+      "PlateNumb": "KKA-6715",
+      "OperatorID": "64",
+      "OperatorNo": "0902",
+      "RouteUID": "THB6670",
+      "RouteID": "6670",
+      "RouteName": {
+        "Zh_tw": "6670",
+        "En": "6670"
+      },
+      "SubRouteUID": "THB667002",
+      "SubRouteID": "667002",
+      "SubRouteName": {
+        "Zh_tw": "6670",
+        "En": "6670"
+      },
+      "Direction": 1,
+      "BusPosition": {
+        "PositionLon": 120.911235,
+        "PositionLat": 23.866545,
+        "GeoHash": "wsjzz2ube"
+      },
+      "Speed": 0,
+      "Azimuth": 115,
+      "DutyStatus": 1,
+      "BusStatus": 0,
+      "MessageType": 1,
+      "GPSTime": "2026-12-17T06:20:16+08:00",
+      "SrcRecTime": "2026-12-17T06:20:16+08:00",
+      "SrcTransTime": "2026-12-17T06:20:16+08:00",
+      "UpdateTime": "2026-12-17T06:20:21+08:00"
+    },
+    {
+      "PlateNumb": "KKZ-8685",
+      "OperatorID": "64",
+      "OperatorNo": "0902",
+      "RouteUID": "THB6670",
+      "RouteID": "6670",
+      "RouteName": {
+        "Zh_tw": "6670",
+        "En": "6670"
+      },
+      "SubRouteUID": "THB6670E2",
+      "SubRouteID": "6670E2",
+      "SubRouteName": {
+        "Zh_tw": "6670E",
+        "En": "6670E"
+      },
+      "Direction": 1,
+      "BusPosition": {
+        "PositionLon": 120.961246666667,
+        "PositionLat": 23.968795,
+        "GeoHash": "wsq02e3k3"
+      },
+      "Speed": 0,
+      "Azimuth": 0,
+      "DutyStatus": 2,
+      "BusStatus": 0,
+      "MessageType": 1,
+      "GPSTime": "2026-12-17T06:10:05+08:00",
+      "SrcRecTime": "2026-12-17T06:10:04+08:00",
+      "SrcTransTime": "2026-12-17T06:10:04+08:00",
+      "UpdateTime": "2026-12-17T06:10:06+08:00"
+    }
+  ],
   "arrivals_count": 850,
   "arrivals": [
     {
@@ -38,9 +167,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -70,9 +199,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -102,9 +231,9 @@
       "StopStatus": 4,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -134,9 +263,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -166,9 +295,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -198,12 +327,12 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
-      "PlateNumb": "-1",
+      "PlateNumb": "KKA-6738",
       "StopUID": "THB248026",
       "StopID": "248026",
       "StopName": {
@@ -223,16 +352,17 @@
         "En": "6670G"
       },
       "Direction": 1,
-      "StopCountDown": 0,
-      "CurrentStop": "-1",
+      "EstimateTime": 1319,
+      "StopCountDown": 17,
+      "CurrentStop": "267268",
       "DestinationStop": "312548",
       "StopSequence": 46,
-      "StopStatus": 1,
+      "StopStatus": 0,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:26:50+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -262,9 +392,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -294,9 +424,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -326,9 +456,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -358,9 +488,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -390,9 +520,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -422,9 +552,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -454,12 +584,12 @@
       "StopStatus": 4,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
-      "PlateNumb": "-1",
+      "PlateNumb": "975-FX",
       "StopUID": "THB248059",
       "StopID": "248059",
       "StopName": {
@@ -479,16 +609,17 @@
         "En": "6670D"
       },
       "Direction": 0,
-      "StopCountDown": 0,
-      "CurrentStop": "-1",
+      "EstimateTime": 102,
+      "StopCountDown": 2,
+      "CurrentStop": "278192",
       "DestinationStop": "252627",
       "StopSequence": 15,
-      "StopStatus": 1,
+      "StopStatus": 0,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:26:50+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -518,9 +649,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -550,9 +681,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -582,9 +713,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -614,9 +745,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -646,9 +777,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -678,9 +809,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -710,9 +841,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -742,9 +873,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -774,9 +905,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -806,9 +937,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -838,9 +969,9 @@
       "StopStatus": 4,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -870,9 +1001,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -902,9 +1033,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -934,9 +1065,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -966,9 +1097,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -998,9 +1129,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1030,9 +1161,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1062,9 +1193,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1094,12 +1225,12 @@
       "StopStatus": 4,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
-      "PlateNumb": "-1",
+      "PlateNumb": "975-FX",
       "StopUID": "THB248151",
       "StopID": "248151",
       "StopName": {
@@ -1119,16 +1250,17 @@
         "En": "6670D"
       },
       "Direction": 0,
-      "StopCountDown": 0,
-      "CurrentStop": "-1",
+      "EstimateTime": 1494,
+      "StopCountDown": 19,
+      "CurrentStop": "278192",
       "DestinationStop": "252627",
       "StopSequence": 32,
-      "StopStatus": 1,
+      "StopStatus": 0,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:26:50+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1158,9 +1290,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1190,9 +1322,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1222,9 +1354,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1254,9 +1386,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1286,9 +1418,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1318,12 +1450,12 @@
       "StopStatus": 4,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
-      "PlateNumb": "-1",
+      "PlateNumb": "975-FX",
       "StopUID": "THB248185",
       "StopID": "248185",
       "StopName": {
@@ -1343,16 +1475,17 @@
         "En": "6670D"
       },
       "Direction": 0,
-      "StopCountDown": 0,
-      "CurrentStop": "-1",
+      "EstimateTime": 2020,
+      "StopCountDown": 28,
+      "CurrentStop": "278192",
       "DestinationStop": "252627",
       "StopSequence": 41,
-      "StopStatus": 1,
+      "StopStatus": 0,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:26:50+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1382,9 +1515,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1414,9 +1547,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1446,9 +1579,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1478,9 +1611,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1510,9 +1643,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1542,12 +1675,12 @@
       "StopStatus": 4,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
-      "PlateNumb": "-1",
+      "PlateNumb": "975-FX",
       "StopUID": "THB248188",
       "StopID": "248188",
       "StopName": {
@@ -1567,16 +1700,17 @@
         "En": "6670D"
       },
       "Direction": 0,
-      "StopCountDown": 0,
-      "CurrentStop": "-1",
+      "EstimateTime": 2062,
+      "StopCountDown": 29,
+      "CurrentStop": "278192",
       "DestinationStop": "252627",
       "StopSequence": 42,
-      "StopStatus": 1,
+      "StopStatus": 0,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:26:50+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1606,9 +1740,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1638,9 +1772,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1670,9 +1804,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1702,9 +1836,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1734,9 +1868,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1766,9 +1900,9 @@
       "StopStatus": 4,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1798,9 +1932,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1830,9 +1964,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1862,9 +1996,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1894,9 +2028,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1926,9 +2060,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1958,9 +2092,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -1990,9 +2124,9 @@
       "StopStatus": 4,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2022,9 +2156,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2054,9 +2188,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2086,9 +2220,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2118,9 +2252,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2150,9 +2284,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2182,9 +2316,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2214,9 +2348,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2246,12 +2380,12 @@
       "StopStatus": 4,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
-      "PlateNumb": "-1",
+      "PlateNumb": "975-FX",
       "StopUID": "THB248251",
       "StopID": "248251",
       "StopName": {
@@ -2271,16 +2405,17 @@
         "En": "6670D"
       },
       "Direction": 0,
-      "StopCountDown": 0,
-      "CurrentStop": "-1",
+      "EstimateTime": 746,
+      "StopCountDown": 9,
+      "CurrentStop": "278192",
       "DestinationStop": "252627",
       "StopSequence": 22,
-      "StopStatus": 1,
+      "StopStatus": 0,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:26:50+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2310,9 +2445,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2342,9 +2477,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2374,9 +2509,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2406,9 +2541,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2438,9 +2573,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2470,9 +2605,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2502,12 +2637,12 @@
       "StopStatus": 4,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
-      "PlateNumb": "-1",
+      "PlateNumb": "975-FX",
       "StopUID": "THB248269",
       "StopID": "248269",
       "StopName": {
@@ -2527,16 +2662,17 @@
         "En": "6670D"
       },
       "Direction": 0,
-      "StopCountDown": 0,
-      "CurrentStop": "-1",
+      "EstimateTime": 1132,
+      "StopCountDown": 14,
+      "CurrentStop": "278192",
       "DestinationStop": "252627",
       "StopSequence": 27,
-      "StopStatus": 1,
+      "StopStatus": 0,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:26:50+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2566,9 +2702,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2598,9 +2734,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2630,9 +2766,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2662,9 +2798,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2694,9 +2830,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2726,9 +2862,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2758,12 +2894,12 @@
       "StopStatus": 4,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
-      "PlateNumb": "-1",
+      "PlateNumb": "975-FX",
       "StopUID": "THB248287",
       "StopID": "248287",
       "StopName": {
@@ -2783,16 +2919,17 @@
         "En": "6670D"
       },
       "Direction": 0,
-      "StopCountDown": 0,
-      "CurrentStop": "-1",
+      "EstimateTime": 521,
+      "StopCountDown": 5,
+      "CurrentStop": "278192",
       "DestinationStop": "252627",
       "StopSequence": 18,
-      "StopStatus": 1,
+      "StopStatus": 0,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:26:50+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2822,9 +2959,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2854,9 +2991,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2886,9 +3023,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2918,9 +3055,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2950,9 +3087,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -2982,9 +3119,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -3014,9 +3151,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -3046,9 +3183,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -3078,9 +3215,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -3110,9 +3247,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -3142,9 +3279,9 @@
       "StopStatus": 1,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
       "PlateNumb": "-1",
@@ -3174,12 +3311,12 @@
       "StopStatus": 4,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:27:14+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     },
     {
-      "PlateNumb": "-1",
+      "PlateNumb": "975-FX",
       "StopUID": "THB248384",
       "StopID": "248384",
       "StopName": {
@@ -3199,16 +3336,17 @@
         "En": "6670D"
       },
       "Direction": 0,
-      "StopCountDown": 0,
-      "CurrentStop": "-1",
+      "EstimateTime": 2095,
+      "StopCountDown": 30,
+      "CurrentStop": "278192",
       "DestinationStop": "252627",
       "StopSequence": 43,
-      "StopStatus": 1,
+      "StopStatus": 0,
       "MessageType": 2,
       "IsLastBus": false,
-      "DataTime": "2026-12-17T03:38:46+08:00",
-      "SrcTransTime": "2026-12-17T03:38:49+08:00",
-      "UpdateTime": "2026-12-17T03:38:51+08:00"
+      "DataTime": "2026-12-17T06:26:50+08:00",
+      "SrcTransTime": "2026-12-17T06:27:17+08:00",
+      "UpdateTime": "2026-12-17T06:27:21+08:00"
     }
   ]
 }
